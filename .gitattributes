@@ -1,0 +1,3 @@
+# Keep release archives clean and focused on runnable source files
+.gitignore export-ignore
+.gitattributes export-ignore

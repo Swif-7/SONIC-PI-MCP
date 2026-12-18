@@ -1,0 +1,30 @@
+{
+  "name": "sonic-pi-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for driving local Sonic Pi (v4.x)",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "sonic-pi-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Swif-7/SONIC-PI-MCP.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sonic-pi",
+    "osc",
+    "live-coding",
+    "music"
+  ]
+}

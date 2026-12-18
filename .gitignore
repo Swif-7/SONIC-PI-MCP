@@ -1,0 +1,27 @@
+# Dependencies (project is zero-dependency by default)
+node_modules/
+
+# Local personal tracks & agent rules (kept strictly local)
+tracks/
+AGENTS.md
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Recorded audio exports
+*.wav
+*.flac
+*.mp3
+*.ogg
+recordings/
+
+# Editor / IDE caches
+.vscode/
+.idea/
